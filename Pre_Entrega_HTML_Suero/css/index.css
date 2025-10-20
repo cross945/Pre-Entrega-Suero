@@ -1,0 +1,96 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bogle&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Hegarty&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Allan:wght@400;700&family=BBH+Sans+Hegarty&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.header_css {
+  font-family: "BBH Sans Hegarty", sans-serif;
+}
+
+.video{
+  border-radius: 8px;
+  padding: 8px;
+  background-color: darkblue;
+}
+
+.lista-links {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  font-family: "BBH Sans Hegarty", sans-serif;
+
+  background-color: steelblue;
+  border-radius: 15px;
+}
+
+.body_css {
+    background-image: url('../media/img/fondo.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+
+.bienvenida {
+  background-color: greenyellow;
+  font-family:  "Farsan", cursive;
+  font-size: clamp(25px, 8vw , 14px);
+  border-radius: 15px;
+  border-style: dashed;
+}
+
+.servicios {
+  font-family: "Farsan", cursive;
+  border-radius: 15px;
+  border-style: double;
+}
+
+.item-tit {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.imagen-card {
+  width: 280px;
+  border-radius: 8px;
+  background-color: darkblue;
+  padding: 8px;
+}
+
+
+.prod-item {
+  border: 2px solid darkblue;
+  border-radius: 8px;
+  padding: 8px;
+}
+
+
+.prod-container {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 16px;
+  border-style: double;
+}
+
+.btn-agregar {
+  background-color: rgb(15, 75, 15);
+  color: antiquewhite;
+  font-size: 20px;
+  padding: 4px;
+  border-radius: 8px;
+}
+
+.btn-agregar:hover {
+  background-color: green;
+}
